@@ -1,0 +1,444 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Figtree:ital,wght@0,300..900;1,300..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Marvel:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Navy-850-introandemailsignup-background: hsl(217, 28%, 15%);
+    --Navy-900-mainbackground: hsl(218, 28%, 13%);
+    --Navy-950-footerbackground: hsl(216, 53%, 9%);
+    --Navy-800-testimonials-background: hsl(219, 30%, 18%);
+    --Teal-200-inside-call-to-action-gradient: hsl(176, 68%, 64%);
+    --Cyan-500-inside-call-to-action-gradient: hsl(198, 60%, 50%);
+    --Red-500-error: hsl(0, 100%, 63%);
+    --White: hsl(0, 0%, 100%)
+}
+
+body {
+    background-color: var(--Navy-900-mainbackground);
+    background-image: url('/images/bg-curvy-desktop.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    font-family: "Open Sans", sans-serif;
+    ;
+
+}
+
+h1,
+button {
+    font-family: "Raleway", sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* flex-wrap: wrap; */
+    padding: 2rem 3rem;
+    background: var(--Navy-850-introandemailsignup-background);
+
+}
+
+.links a {
+    margin: 16px;
+}
+
+.links a:last-child {
+    margin-right: 0;
+}
+
+a {
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.hero-section-con {
+
+    background: var(--Navy-850-introandemailsignup-background);
+}
+
+.hero-section {
+    text-align: center;
+    color: white;
+    width: 490px;
+    margin: 0 auto;
+}
+
+.hero-section img {
+    width: 550px;
+    margin-bottom: 0.9rem;
+}
+
+.hero-section p {
+    margin: 0.9rem 0;
+}
+
+button {
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 14px;
+    border: none;
+    width: 150px;
+    background: var(--Cyan-500-inside-call-to-action-gradient);
+    color: white;
+    cursor: pointer;
+}
+
+button:hover{
+    background: var(--Teal-200-inside-call-to-action-gradient);
+}
+
+.cards {
+    padding: 4rem 2rem;
+    gap: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    width: 800px;
+    text-align: center;
+    flex-wrap: wrap;
+    color: white;
+
+}
+
+.card img {
+    width: 50px;
+}
+
+.card {
+    width: 300px;
+}
+
+.card h2 {
+    margin: 13px 0;
+}
+
+.productive-con {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.productive-con .stay {
+    width: 550px;
+}
+
+.text {
+    width: 355px;
+}
+
+.text p {
+    margin: 15px 0;
+}
+
+.see {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 5px;
+    color: var(--Teal-200-inside-call-to-action-gradient);
+    border-bottom: 2px solid hsl(176, 68%, 64%);
+    width: 180px;
+}
+
+.review {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    min-height: 60vh;
+    color: white;
+    flex-wrap: wrap;
+
+
+}
+
+.review .testimonial {
+    width: 320px;
+    background: var(--Navy-800-testimonials-background);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.review .profile {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.review img {
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+}
+
+.access {
+    color: white;
+    background: var(--Navy-850-introandemailsignup-background);
+    width: 600px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 5px;
+    margin: 0 auto;
+    box-shadow: 2px 2px 2px 2px black;
+    position: relative;
+    top: 80px;
+}
+
+.access p {
+    margin: 10px 0;
+}
+
+.access input {
+    width: 280px;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.error{
+    border: 2px solid hsl(0, 100%, 63%);
+}
+
+.error-message{
+    color: hsl(0, 100%, 63%);
+}
+
+.success{
+    border: 2px solid green;
+}
+
+footer {
+    background: var(--Navy-950-footerbackground);
+    padding: 5rem;
+}
+
+.footer-flex {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    /* flex-wrap: wrap; */
+
+}
+
+.logo {
+    margin-bottom: 10px;
+}
+
+footer a {
+    display: block;
+    margin-bottom: 10px;
+}
+
+footer .location {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 15px;
+    width: 300px;
+    color: white;
+
+}
+
+.contact {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color:white;
+}
+
+.attribution a:hover{
+    color: var(--Navy-900-mainbackground);
+}
+
+.icon img {
+    filter: brightness(0) invert(1);
+}
+
+.icon-menu {
+    display: none;
+}
+
+.backdrop {
+    display: none;
+}
+
+
+@media (max-width: 768px) {
+
+
+    nav {
+        padding: 1rem;
+        position: sticky;
+    }
+
+
+
+    .hero-section {
+        width: 300px;
+        text-align: center;
+    }
+
+    .hero-section img {
+        width: 250px;
+    }
+
+    .hero-section h1 {
+        font-size: 25px;
+    }
+
+    .cards {
+        width: 300px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .card {
+        width: 250px;
+        margin-bottom: 3rem;
+    }
+
+    .productive-con .stay {
+        width: 300px;
+        text-align: center;
+    }
+
+    .review {
+        display: block;
+        margin-top: 6rem;
+
+    }
+
+    .access input {
+        margin-bottom: 15px;
+    }
+
+    .access button {
+        width: 280px;
+
+    }
+
+    .review .testimonial {
+        margin: 0px auto 15px;
+    }
+
+    .access {
+        width: 320px;
+        position: relative;
+    }
+
+    footer {
+        padding: 7rem 0 0;
+        padding-left: 2rem;
+    }
+
+    .footer-flex {
+        display: block;
+    }
+
+    .text {
+        width: 300px;
+    }
+
+    .about {
+        padding: 2rem 0;
+    }
+
+    .icon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+
+    }
+
+    .links {
+        position: fixed;
+        width: 200px;
+        top: 0;
+        right: -200px;
+        background: var(--Navy-800-testimonials-background);
+        min-height: 100vh;
+        display: flex;
+        padding-left: 20px;
+        padding-top: 70px;
+        flex-direction: column;
+        transition: all 1s ease;
+        z-index: 99;
+    }
+
+    .links.active {
+        right: 0;
+    }
+
+    .backdrop {
+        display: none;
+        position: fixed;
+        width: 100vw;
+        height: 100vh;
+        background: black;
+        opacity: 0.4;
+        z-index: 98;
+        top: 0;
+        left: 0;
+
+    }
+
+    .icon-menu{
+        filter: brightness(0) invert(1);
+    }
+
+    .backdrop.active {
+        display: block;
+    }
+
+    .menu-open {
+        display: inline-block;
+
+    }
+
+    .menu-open.active {
+        display: none;
+    }
+
+    .menu-close {
+        display: none;
+    }
+
+    .menu-close.active {
+        display: block;
+        z-index: 100;
+    }
+
+
+
+
+}
